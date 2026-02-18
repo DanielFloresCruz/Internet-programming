@@ -1,0 +1,145 @@
+
+
+/* Ajuste para navbar fijo */
+body {
+  padding-top: 70px; /* evita que el navbar tape el contenido */
+  background: #1a1a1a;
+  color: #f0f0f0;
+  font-family: Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: rgb(107, 5, 125) !important; /* color morado */
+}
+.navbar-brand {
+  color: #f0f0f0 !important;
+}
+.navbar-nav .nav-link {
+  color: #f0f0f0 !important;
+  text-transform: uppercase;
+  transition: all 300ms ease;
+}
+.navbar-nav .nav-link:hover {
+  transform: scale(1.1);
+  background: rgb(104, 37, 116);
+  box-shadow: 0px 0px 10px 0px rgb(193, 51, 228);
+  color: #fff !important;
+}
+
+/* Parte del menu*/
+.dropdown-menu{
+   background-color: #1a1a1a !important; 
+   border: none;
+}
+.dropdown-menu .dropdown-item{
+    color: #f0f0f0 !important;
+    text-transform: uppercase;
+    transition: all 300ms ease;
+}
+.dropdown-menu .dropdown-item:hover{
+    transform: scale(1.1);
+    background: rgb(104, 37, 116);
+    box-shadow: 0px 0px 10px 0px rgb(193, 51, 228);
+    color: #fff !important;
+}
+/* Títulos */
+h1 {
+  font-size: 2.5em;
+  color: rgb(107, 5, 125);
+  text-align: center;
+  margin-bottom: 30px;
+}
+h2 {
+  font-size: 2em;
+  color: rgb(107, 5, 125);
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+h3 {
+  font-size: 1.5em;
+  color: #c133e4;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+/* Imagen centrada */
+.img-dino-center {
+  display: block;
+  margin: 20px auto;
+  width: 400px;
+  height: auto;
+}
+.img-float {
+  float: left;          /* la imagen se queda a la izquierda */
+  margin: 0 15px 10px 0; /* espacio alrededor para que el texto no se pegue */
+  width: 300px;         /* tamaño de la imagen */
+}
+.img-floatD {
+  float: right;          /* la imagen se queda a la derecha */
+  margin: 0 0 10px 15px; /* espacio alrededor para que el texto no se pegue */
+  width: 300px;         /* tamaño de la imagen */
+}
+
+/* Contacto */
+.contacto {
+  background: #1a1a1a;
+  padding: 20px;
+  text-align: center;
+}
+.contacto-menu ul {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.contacto-menu li {
+  text-align: center;
+}
+
+
+/* Iconos sociales */
+.contacto-menu .github a {
+  background-image: url(Imagenes/social.png);
+  background-size: 75px;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: block;
+  width: 75px;
+  height: 75px;
+}
+.contacto-menu .linkedin a {
+  background-image: url(Imagenes/linkedin\ \(1\).png);
+  background-size: 75px;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: block;
+  width: 75px;
+  height: 75px;
+}
+.contacto-menu .correo a {
+  background-image: url(Imagenes/email.png);
+  background-size: 75px;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: block;
+  width: 75px;
+  height: 75px;
+}
+.img-modal-trigger {
+  width: 75px;
+  height: 75px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.img-modal-trigger:hover {
+  transform: scale(1.1);
+}
+
+nav > ul > li > a:hover{
+    transform: scale(1.1);
+    background: rgb(104, 37, 116);
+    box-shadow: 0px 0px 10px 0px  rgb(193, 51, 228) ;
+}
