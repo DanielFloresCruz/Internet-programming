@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Blog Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel='stylesheet' href="style.css">
+  <style>
+    /* Ajuste para que el contenido no quede oculto detrás del navbar fijo */
+    body {
+      padding-top: 70px; /* ajusta según la altura de tu navbar */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Navbar fijo -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="Imagenes/logoT.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+          Daniel Flores Cruz
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarScroll">
+          <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll">
+            <li class="nav-item">
+              <a class="nav-link active" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                Mis Gustos
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#dinosaurios">Dinosaurios</a></li>
+                <li><a class="dropdown-item" href="#videojuegos">Video Juegos</a></li>
+                <li><a class="dropdown-item" href="#peliculas">Películas</a></li>
+                <li><a class="dropdown-item" href="#mitologia">Mitología</a></li>
+                <li><a class="dropdown-item" href="#motivacion">Motivación</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Buscar">
+            <button class="btn btn-outline-success" type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Secciones -->
+  <section id="inicio" class="p-5">
+    <h1>Bienvenido a mi Blog</h1>
+    <p>Pues como cualquier estudianrte mis intereses
+son variados, me gusta mucho la paleontología se podria decir que soy un dino nerd no conosco todo sobre estas facinantes criaturas pero desde niño siempre he cresido con un fanatismo hacia estps,
+ la mitología principalmente me interesaba la mitologia romana y aquien no le ha interesado en algun punto las historias sobre los dioses o la forma en que Hercules completo sus 12 trabajos para convertirce en dios,
+los videojuegos es algo que nuna falla al preguntarle que le gusta a un joven y menos en el aera de la ingenieria, las películas
+        </p>
+  </section>
+  <section id="misgustos" class="p-5">
+    <h2>Mis Gustos</h2>
+    <p>Pues como cualquier estudianrte mis intereses
+son variados, me gusta mucho la paleontología se podria decir que soy un dino nerd no conosco todo sobre estas facinantes criaturas pero desde niño siempre he cresido con un fanatismo hacia estps,
+ la mitología principalmente me interesaba la mitologia romana y aquien no le ha interesado en algun punto las historias sobre los dioses o la forma en que Hercules completo sus 12 trabajos para convertirce en dios,
+los videojuegos es algo que nuna falla al preguntarle que le gusta a un joven y menos en el aera de la ingenieria, las películas
+        </p>
+  </section>
+
+  <section id="dinosaurios" class="p-5">
+    <h2>Dinosaurios</h2>
+     <p>Me apasiona la paleontología desde niño y siempre he sido un gran fan de los dinosaurios. Me fascina aprender sobre las diferentes especies, sus características y cómo vivían en la Tierra hace millones de años.
+        Tengo un dinosaruiro favorito  un repitl volador favorito y un reptil marino favorito, porque esto es algo que sorprendentemente mucha gente no sabe pero los no todos los animales que se extinguieron hace miles de años son dinosarurios
+        <img src="Imagenes/Trick.png" alt="Triceratops" class="img-floatD"> se dividne en 3 grandes grupos los dinosarurios, los reptiles voladores y los reptiles marinos cada uno con sus caracteristicas unicas y fascinantes. Mi dinosaurio favorito es el Triceratops, un herbívoro con tres cuernos impresionantes 
+        y un gran volante óseo en su cabeza, ya que este era capas de defenderse de los depredadores como el Tiranosaurio Rex que era un carnivoro feroz y ademas es el mas conocido.
+       </p>
+       <!-- <img src="Imagenes/Trick.png" alt="Triceratops" class="img-dino-center"> -->
+        <p>
+        El Quetzalcoatlus es mi reptil volador favorito, conocido por ser uno de los animales voladores más grandes que jamás haya existido. Su envergadura podía alcanzar hasta 10 metros, lo que lo convierte en una criatura verdaderamente impresionante.
+        El Mosasaurus es mi reptil marino favorito. Este depredador acuático era enorme, con una longitud que podía superar los 15 metros. Era un cazador formidable en los océanos prehistóricos y me fascina su adaptación al medio acuático.
+            </p>
+  </section>
+
+  <section id="videojuegos" class="p-5">
+    <h2>Video Juegos</h2>
+    <p>Disfruto muchos los video juegos ya que aunque muchas personas los ven como perdida de tiempo 
+        para mi son una forma de entretenimiento y tambien una forma de aprender, ya que muchos juegos tienen historias interesantes y tambien pueden enseñar habilidades como la resolución de problemas, la estrategia y la coordinación mano-ojo.
+         Algunos de mis juegos favoritos incluyen títulos como Minecraft, toda la saga de Assassin's Creed y Halo entre otros, cada uno de estos juegos tiene algo especial que me gusta y me hace querer seguir jugando, ya sea la creatividad que ofrece Minecraft, la historia y la ambientación de Assassin's Creed o la acción intensa de Halo.
+       los videojuegos también me han permitido conectarme con amigos y otros jugadores en línea, lo que ha sido una experiencia social muy positiva para mí. En resumen, los videojuegos son una parte importante de mi vida y los disfruto mucho por su capacidad para entretenerme, enseñarme y conectarme con otros.  estos ultmos 
+        consegui a mi player 2 que es mi novia y ahora jugamos juntos y es algo que me encanta ya que no solo compartimos el tiempo jugando sino tambien compartimos risas, estrategias y momentos divertidos juntos, lo que hace que nuestra relación sea aún más especial.
+    </p>
+  </section>
+
+  <section id="peliculas" class="p-5">
+    <h2>Películas</h2>
+     <p>Me encanta el cine y como es de esperarce me encantan las peliculas de dinosaurios tambien soy fanatico de las peliculas de ciencia ficcion y monstruos gigantes como lo son Titanes del pacifi, Godzilla entre otras
+            me facinan tambien las peliculas de Maze Runner y la saga de Harry Potter, cada una de estas peliculas tiene algo especial que me gusta y me hace querer seguir viendo, ya sea la acción y los efectos especiales de las peliculas de dinosaurios, la historia y la ambientación de las peliculas de ciencia ficcion o la magia y la aventura de las peliculas de Harry Potter.
+             Las películas son una forma maravillosa de escapar de la realidad y sumergirse en mundos imaginarios llenos de emociones, aventuras y enseñanzas. Me encanta cómo el cine puede transportarnos a lugares increíbles y hacernos sentir una amplia gama de emociones, desde la emoción hasta la tristeza o la risa. En resumen, las películas son una parte importante de mi vida y las disfruto mucho por su capacidad para entretenerme, inspirarme y hacerme reflexionar sobre diferentes aspectos de la vida.
+             todos tenemos ese momento canonico donde una pelicula nos destroso en mi caso es Hachico, ya que siempre he tenido mascotas en su malloria perros entonces ver esa pelicula me destrozo el corazon y me hizo llorar como nunca antes habia llorado con una pelicula, ya que en la ecena donde muere el profesro
+             me recordo a cuado trataba de enceñar a mi perro Cliffort a hacer trucos y cuando por fin los aprendio murio, es una historia tan conmovedora sobre la lealtad y el amor incondicional de un perro hacia su dueño, y aunque se que es una historia real siempre me ha tocado el corazon y me ha hecho reflexionar sobre la importancia de valorar a nuestras mascotas y el amor que nos brindan cada dia.
+        </p>
+  </section>
+
+  <section id="mitologia" class="p-5">
+    <h2>Mitología</h2>
+    <p> La mitología siempre me ha fascinado porque cada cultura creó relatos para explicar el mundo y transmitir valores. En la romana me atraen las hazañas de Hércules y la influencia de los dioses en la vida cotidiana. La griega, por su parte, me encanta por la profundidad de sus historias, como la Odisea de Ulises o el mito de Prometeo que robó el fuego para los hombres. </p> 
+      <p> También me interesa la mitología nórdica, con figuras como Thor y Odín, que muestran un mundo lleno de batallas épicas y destino inevitable en el Ragnarök. La egipcia me parece fascinante por su conexión con la vida después de la muerte y dioses como Anubis y Ra. </p> 
+      <p> Finalmente, no puedo dejar de lado la mitología mexica, con Quetzalcóatl y Huitzilopochtli, que reflejan la riqueza cultural de México y su visión del cosmos. Todas estas tradiciones me inspiran porque muestran cómo la humanidad ha buscado siempre darle sentido a la existencia a través de relatos llenos de símbolos y enseñanzas. </p>
+       
+  </section>
+
+  <section id="motivacion" class="p-5">
+    <h2>Motivación</h2>
+    <p>Honestamente mi frase favorita era que tenia que "luchar por mis sueños incluso si te toca luchar solo " de Mente$ Millonarias.
+            Pero ahora que conoci a mi novia y me di cuenta que no tengo que luchar solo por mis sueños, ahora mi frase favorita es "Lucha 
+            por tus sueños pero no olvides luchar por los sueños de la persona que amas" tambien de Mente$ Millonarias</p>
+
+            <p><img src="Imagenes/Nosotros.jpeg" alt="Nosostros" class="img-float">
+              Porque no solo lucho por mis sueños sino tambien por los sueños de mi novia y eso me motiva a seguir adelante y a no rendirme nunca,
+             aunque se que no es facil pero tampoco es imposible, asi que seguire luchando por mis sueños y por los sueños de mi novia
+             ya que ella fue la primera que realmente me vio ese simple acto el verme atravez de las cerraduras que uno pone con el paso del tiempo para 
+             protegerse de las personas toxicas y dañinas que uno se encuentra en el camino, ella fue la primera que me vio atravez de esas cerraduras y me acepto tal y como soy y 
+             eso es algo que nunca voy a olvidar y siempre voy a agradecerle por eso, asi que seguire luchando por mis sueños y por los sueños de mi novia porque ella es lo mas importante para mi y quiero verla feliz siempre</p>
+        </p>
+  </section>
+
+  <section id="contacto" class="p-5">
+    <h2>Contacto</h2>
+    <nav class="contacto-menu">
+    <ul>
+      <li class="github">
+        <h3>GitHub</h3>
+        <a href="https://github.com/DanielFloresCruz"></a>
+      </li>
+      <li class="linkedin">
+        <h3>LinkedIn</h3>
+        <a href="https://www.linkedin.com/in/daniel-flores-cruz-23959129b/"></a>
+      </li>
+      <li class="correo">
+  <!-- Imagen que abre el modal -->
+  <h3>Correo</h3> 
+  <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal" class="correo-icon"></a>
+
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Correo</h1>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+         daniel.flores6580@alumnos.udg.mx
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+
+    </ul>
+  </nav>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

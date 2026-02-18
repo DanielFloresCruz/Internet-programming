@@ -1,0 +1,334 @@
+*{
+    margin: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, sans-serif;
+    text-decoration: none;
+    color: #f0f0f0;
+    
+}
+
+header{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #1a1a1a;
+
+}
+
+/*Header superior*/
+
+.parte__superior{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.logo img{
+    width: 250px;
+
+}
+h1 {
+  font-size: 2.5em;
+  color: #a020f0;
+  text-align: center;
+  margin-bottom: 30px; /* espacio debajo del título */
+}
+
+h2 {
+  font-size: 2em;
+  color: rgb(107, 5, 125);
+  margin-top: 40px;   /* espacio arriba */
+  margin-bottom: 20px; /* espacio debajo */
+  
+}
+
+h3 {
+  font-size: 1.5em;
+  color: #c133e4;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+
+.busqueda{
+    width: 300px;
+    padding: 10px;
+}
+
+/* Parte del menu*/
+.menu__superior{
+    width: 100%;
+    height: 70px;
+    background: rgb(107, 5, 125);
+    padding: 0px 20px;
+}
+.menu{
+    max-width: 1200px;
+    margin: auto;
+    height: 100%;
+}
+
+nav{
+    height: 100%;
+}
+nav > ul{
+    height: 100%;
+    display: flex;
+}
+
+nav  ul  li{
+    height: 100%;
+    list-style: none;
+    position: relative;
+}
+
+.img-dino-center {
+  display: block;            
+  margin: 20px auto;         
+  width: 400px;
+  height: auto;
+}
+
+
+
+/*Configuracion del icono*/
+nav > ul > li:first-child > a {
+    background-image: url(../Inthernet/BlogHTML%20y%20CSS/../Inthernet/Imagenes/dinosaurB.png);
+    background-size: 75px;
+    background-repeat: no-repeat;
+    background-position: center center;
+    padding: 40px;
+
+}
+nav > ul > li:first-child:hover> a {
+    background-image: url(../Inthernet/BlogHTML%20y%20CSS/../Inthernet/Imagenes/dinosaurB.png);
+    background-size: 75px;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-position: center center;
+
+}
+
+nav > ul > li > a{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 14px;
+    color: #f0f0f0;
+    text-transform: uppercase;
+    font-style: 14px;
+    transition: all 300ms ease;
+}
+
+nav > ul > li > a:hover{
+    transform: scale(1.1);
+    background: rgb(104, 37, 116);
+    box-shadow: 0px 0px 10px 0px  rgb(193, 51, 228) ;
+}
+/* Contacto */
+.contacto {
+  background: #1a1a1a;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Contenedor del menú de contacto */ 
+.contacto-menu ul { 
+    display: flex; /* coloca los <li> en fila */ 
+    justify-content: center; /* centra los iconos */
+    gap: 50px; /* espacio entre cada icono */ list-style: none; 
+    padding: 0; margin: 20px 0; } 
+    .contacto-menu li {
+         text-align: center; /* centra el título y el icono */ 
+        }
+        
+/* Icono GitHub dentro del menú de contacto */
+.contacto-menu .github a {
+  background-image: url(../Inthernet/BlogHTML%20y%20CSS/../Inthernet/Imagenes/social.png);
+  background-size: 75px;
+  background-repeat: no-repeat;
+  background-position: center center;
+  display: block;
+  width: 75px;
+  height: 75px;
+  cursor: pointer;
+}
+
+.contacto-menu .github:hover> a {
+    background-image: url(../Inthernet/BlogHTML%20y%20CSS/../Inthernet/Imagenes/social.png);
+    background-size: 75px;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-position: center center;
+
+}
+/*Icono de Linkedin*/
+.contacto-menu .linkedin a {
+  background-image: url(../Inthernet/BlogHTML%20y%20CSS/../Inthernet/Imagenes/linkedin\ \(1\).png);
+  background-size: 75px;
+  background-repeat: no-repeat;
+  background-position: center center;
+  display: block;
+  width: 75px;
+  height: 75px;
+  cursor: pointer;
+}
+.contacto-menu .linkedin:hover> a {
+    background-image: url(../Inthernet/BlogHTML%20y%20CSS/../Inthernet/Imagenes/linkedin\ \(1\).png);
+    background-size: 75px;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-position: center center;
+
+}
+nav > ul > li > a{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 14px;
+    color: #f0f0f0;
+    text-transform: uppercase;
+    font-style: 14px;
+    transition: all 300ms ease;
+}
+
+nav > ul > li > a:hover{
+    transform: scale(1.1);
+    background: rgb(104, 37, 116);
+    box-shadow: 0px 0px 10px 0px  rgb(193, 51, 228) ;
+}
+*/
+/* Dejar selecionado donde estas en el menu*/
+#selected{
+      transform: scale(1.1);
+    background-color: rgb(104, 37, 116);
+    box-shadow: 0px 0px 10px 0px  rgb(193, 51, 228) ;
+}
+/*Sub menu*/
+
+nav ul li ul{
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    background:  #1a1a1a;
+    position: absolute;
+    top: 90px;
+    left: -5px;
+    padding: 14px 0px;
+    visibility: hidden;
+    opacity: 0;
+    box-shadow:0px 0px 10px 0px  rgb(193, 51, 228) ;
+    z-index: 10;
+    transition: all 300ms ease;
+}
+
+nav ul li:hover ul{
+    visibility: visible;
+    opacity: 1;
+    top: 70px;
+}
+
+nav ul li ul::before{
+    content: '';
+    width: 0;
+    height: 0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-bottom: 12px solid  #1a1a1a;
+    position: absolute;
+    top: -12px;
+    left: 20px;
+}
+
+nav ul li ul li a{
+    display: block;
+    color: rgb(104, 37, 116);
+    padding: 6px;
+    padding-left: 14px;
+    margin-top: 10px;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: all 300ms ease;
+}
+
+nav ul li ul li a:hover{
+    background: rgb(107, 5, 125);
+    color: #f0f0f0;
+    transform: scale(1.1);
+    padding-left: 30px;
+    font-size: 14px;
+    box-shadow:0px 0px 10px 0px rgb(193, 51, 228) ;
+}
+
+/* ARTICULOS */
+main{
+    background: #1a1a1a;
+    padding: 80px 20px;
+    margin-top: 194px;
+}
+article{
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 40px;
+    background: #1a1a1a;
+}
+article p{
+    margin: 20px ;
+    font-size: 18px;
+    font-weight: 300;
+}
+
+
+/*Intento de ajustar la pagian a la pantalla*/
+@media screen and (max-width: 200px) {
+    .busqueda input{
+        display: none;
+    }
+    .menu__superior{
+        padding: 10px;
+
+    }
+    .logo img{
+        width: 50;
+    }
+    
+    nav > ul {
+        flex-direction: column;
+        background-color: #6e0c80;
+        position: fixed;
+        left: 0;
+        top: 15px;
+        width: 100%;
+        height: 300;
+        transition: all 300ms ease;
+        z-index: 100;
+        opacity: 0;
+        visibility: hidden;
+    }
+    nav > ul > li > a:hover{
+        transform: scale(1);
+    }
+    nav ul li ul{
+        left: 90px;
+
+    }
+    nav > ul > li :hover ul{
+        left: 50px;
+
+    }
+    nav > ul > li :first-child a{
+        background-position: 20px;
+    }
+
+    #seleted{
+        transform:  scale(1);
+    }
+
+}
